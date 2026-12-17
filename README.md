@@ -24,6 +24,10 @@ ZED2i (fixed, eye-to-hand)
   -> libfranka / Franka Hand execution
 ```
 
+## Code samples
+
+- [src/handeye/](src/handeye/) — interactive FR3 eye-to-hand calibration: ChArUco detection, ROS 2 TF sampling, OpenCV hand-eye solvers, validation pose check. The calibration node never commands the robot.
+
 ## Coordinate frames
 
 See [docs/coordinate-frames.md](docs/coordinate-frames.md). In short: a custom world frame rotated relative to the robot base frame, a fixed external camera in an eye-to-hand setup, and object/hole poses expressed relative to that world frame before grasp or insertion poses are generated.
@@ -38,7 +42,7 @@ ROS 2 Humble, libfranka, Franka Hand, ZED2i, FoundationPose, Eigen, C++, Python,
 .
 ├── README.md
 ├── docs/    # system overview and coordinate-frame notes
-├── src/     # code samples authored by Siwei Liu (to be added)
+├── src/handeye/  # FR3 hand-eye calibration code authored by Siwei Liu
 └── media/   # demo screenshots / GIF (to be added)
 ```
 
