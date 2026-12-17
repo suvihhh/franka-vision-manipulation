@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+install/
+log/
+*.pt
+*.pth
+*.onnx
+*.bag
+.env
+*.key
+*.pem
