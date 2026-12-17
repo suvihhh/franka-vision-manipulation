@@ -2,7 +2,7 @@
 
 Vision-guided grasping and shaft-hole insertion on a Franka FR3 arm, using a fixed external ZED2i camera and FoundationPose for 6D object pose estimation.
 
-> Demo image to be added in `media/` by the author.
+![Dual-arm MuJoCo simulation](src/dual-arm-mujoco/dual-arm-mujoco.png)
 
 ## What I built
 
@@ -27,6 +27,7 @@ ZED2i (fixed, eye-to-hand)
 ## Code samples
 
 - [src/handeye/](src/handeye/) — interactive FR3 eye-to-hand calibration: ChArUco detection, ROS 2 TF sampling, OpenCV hand-eye solvers, validation pose check. The calibration node never commands the robot.
+- [src/dual-arm-mujoco/](src/dual-arm-mujoco/) — concise summary of my ongoing dual-arm MuJoCo research simulation on active vision and compliant assembly (simulation milestones M1–M6.1 completed; code and data withheld pending publication).
 
 ## Coordinate frames
 
