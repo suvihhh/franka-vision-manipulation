@@ -4,6 +4,8 @@ Vision-guided grasping and shaft-hole insertion on a Franka FR3 arm, using a fix
 
 ![Dual-arm MuJoCo simulation](src/dual-arm-mujoco/dual-arm-mujoco.png)
 
+**Demo video:** [Franka FR3 manipulation demo](media/franka-demo.mp4)
+
 ## What I built
 
 - ROS 2 Humble + libfranka control in C++, vision and data tools in Python.
@@ -44,7 +46,7 @@ ROS 2 Humble, libfranka, Franka Hand, ZED2i, FoundationPose, Eigen, C++, Python,
 ├── README.md
 ├── docs/    # system overview and coordinate-frame notes
 ├── src/handeye/  # FR3 hand-eye calibration code authored by Siwei Liu
-└── media/   # demo screenshots / GIF (to be added)
+└── media/   # Franka demo video
 ```
 
 ## How to run
